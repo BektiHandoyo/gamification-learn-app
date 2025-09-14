@@ -28,6 +28,9 @@ Pre-commit is configured to use the following tools for checking and formatting 
 - prettier
 - pyupgrade
 
+### NOTE
+Don't forget to copy all file on public/files to the [sitename]/public/files, it part of the fixture
+
 ### License
 
 mit

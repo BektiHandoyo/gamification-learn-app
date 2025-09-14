@@ -5,6 +5,11 @@ app_description = "Developing a gamification system for a lms"
 app_email = "subektisuryo849@gmail.com"
 app_license = "mit"
 
+fixtures = [
+    "Vanity Category",
+    "Vanity"
+]
+
 # Apps
 # ------------------
 

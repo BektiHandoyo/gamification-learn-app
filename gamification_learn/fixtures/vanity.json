@@ -1,0 +1,101 @@
+[
+ {
+  "description": "Cool glasses for you",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/glasses-icon.png",
+  "item_name": "Cool Glasses",
+  "modified": "2025-09-08 11:24:21.397336",
+  "name": "Cool Glasses",
+  "sprite_sheet": "/files/glasses.png",
+  "type": "Eyes"
+ },
+ {
+  "description": "Enhance your vision (not in real life)",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/glass-transparent-icon.png",
+  "item_name": "Glasses",
+  "modified": "2025-09-08 11:24:21.341907",
+  "name": "Glasses",
+  "sprite_sheet": "/files/glasses-transparent.png",
+  "type": "Eyes"
+ },
+ {
+  "description": "The special love I have for you\nMy baby blue",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/shirt-icon-blue.png",
+  "item_name": "Blue Shirt",
+  "modified": "2025-09-09 15:11:17.937491",
+  "name": "Blue Shirt",
+  "sprite_sheet": "/files/blue shirt.png",
+  "type": "Shirt"
+ },
+ {
+  "description": "jeans for yourself",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/jeans-icon111c2e.png",
+  "item_name": "Jeans",
+  "modified": "2025-09-09 15:11:17.827073",
+  "name": "Jeans",
+  "sprite_sheet": "/files/jeans.png",
+  "type": "Lower"
+ },
+ {
+  "description": "A pair of leather shoes",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/leather-shoes-icon.png",
+  "item_name": "leather shoes",
+  "modified": "2025-09-09 15:11:17.737494",
+  "name": "leather shoes",
+  "sprite_sheet": "/files/shoes.png",
+  "type": "Shoes"
+ },
+ {
+  "description": "Default Shirt",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/default-icon-body.png",
+  "item_name": "Default Shirt",
+  "modified": "2025-09-09 18:00:43.374713",
+  "name": "Default Shirt",
+  "sprite_sheet": "/files/body.png",
+  "type": "Shirt"
+ },
+ {
+  "description": "Default Lower body",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/default-icon7dcc5b.png",
+  "item_name": "Default Lower",
+  "modified": "2025-09-09 17:52:59.933479",
+  "name": "Default Lower",
+  "sprite_sheet": "/files/lower-default.png",
+  "type": "Lower"
+ },
+ {
+  "description": "Default Shoes",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/default-iconc018be.png",
+  "item_name": "Default Shoes",
+  "modified": "2025-09-09 17:51:17.455595",
+  "name": "Default Shoes",
+  "sprite_sheet": "/files/bare foot.png",
+  "type": "Shoes"
+ },
+ {
+  "description": "Default Head and it's eyes",
+  "docstatus": 0,
+  "doctype": "Vanity",
+  "icon": "/files/default-icon-eyes.png",
+  "item_name": "Default Eyes",
+  "modified": "2025-09-09 17:57:18.933224",
+  "name": "Default Eyes",
+  "sprite_sheet": "/files/head.png",
+  "type": "Eyes"
+ }
+]

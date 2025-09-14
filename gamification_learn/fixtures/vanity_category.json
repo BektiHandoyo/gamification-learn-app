@@ -1,0 +1,37 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Vanity Category",
+  "icon": "/files/vanity-slotsb4b733.png",
+  "modified": "2025-09-08 11:24:21.497499",
+  "name": "Hair"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vanity Category",
+  "icon": "/files/vanity-slots9a3dda.png",
+  "modified": "2025-09-08 11:24:21.476299",
+  "name": "Shirt"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vanity Category",
+  "icon": "/files/vanity-slots5327f0.png",
+  "modified": "2025-09-08 11:24:21.454434",
+  "name": "Lower"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vanity Category",
+  "icon": "/files/vanity-slots7e64d9.png",
+  "modified": "2025-09-08 11:24:21.425544",
+  "name": "Shoes"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vanity Category",
+  "icon": "/files/vanity-slots.png",
+  "modified": "2025-09-08 11:24:21.517185",
+  "name": "Eyes"
+ }
+]
